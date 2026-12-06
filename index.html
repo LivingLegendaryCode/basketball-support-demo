@@ -1,0 +1,131 @@
+<!-- Basketball Support Demo by Jarrell Warren -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball Support Demo</title>
+    <!-- Link to Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.2/css/all.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" />
+
+<style>body{background:#f5f7fb;color:#172033}.main-content{padding:2rem 0}.support-form{max-width:640px;margin:2rem auto;padding:1.5rem;background:white;border-radius:12px}.images{display:flex;gap:2rem;flex-wrap:wrap;justify-content:center;align-items:center}.images img{max-width:180px;height:140px;object-fit:contain}.note{padding:1.5rem;background:#fff;border-radius:12px}nav ul{flex-wrap:wrap}footer{margin-top:2rem}</style>
+</head>
+<body>
+<div class="alert alert-info text-center mb-0" role="note">Portfolio demo only. No donations are processed and no information is sent or saved.</div>
+    <header class="bg-dark">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col">
+                        <h1 class="text-white h3 py-4">JW Basketball</h1>
+                    </div>
+                    <div class="col">
+                        <nav class="navbar navbar-expand-lg navbar-dark">
+                            <ul class="navbar-nav mr-auto">
+                                <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+                                                                <li class="nav-item"><a href="https://www.espn.com/mens-college-basketball/bracket" class="nav-link">Schedule</a></li>
+                                                                <li class="nav-item"><a href="https://www.ncaa.com/video/basketball-men" class="nav-link">Highlights</a></li>
+                                                                <li class="nav-item"><a href="https://uhcougarpride.com/about-us/contact-us.html" class="nav-link">About</a></li>
+                                                            </ul>
+                                                        </nav>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </header>
+
+                                        <section class="main-content">
+                                            <div class="container">
+                                                <div class="row">
+                                                    <div class="col">
+                                                        <div class="event-info text-center">
+                                                            <p class="lead"><strong>Welcome to Jarrell Warren Basketball League. Build tomorrow’s champions!</strong></p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col d-flex justify-content-center">
+                                                        <div class="images">
+                                                            <img src="img/mavs.png" alt="MAVS" class="img-fluid" width="250" height="75">
+                                                            <img src="img/wings.png" alt="WINGS" class="img-fluid" width="250" height="75">
+                                                            <img src="img/spurs.png" alt="SPURS" class="img-fluid" width="250" height="75">
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col">
+                                                        <div class="support-form">
+                                                            <h2>Support Our Team</h2>
+                                                            <form id="support-form">
+                                                                <div class="row">
+                                                                    <div class="col">
+                                                                        <div data-mdb-input-init class="form-outline mb-4">
+                                                                            <input type="text" required maxlength="80" id="form3Example1" class="form-control" />
+                                                                            <label class="form-label" for="form3Example1">First name</label>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="col">
+                                                                        <div data-mdb-input-init class="form-outline mb-4">
+                                                                            <input type="text" required maxlength="80" id="form3Example2" class="form-control" />
+                                                                            <label class="form-label" for="form3Example2">Last name</label>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                
+                                                                <!-- Email input -->
+                                                                <div data-mdb-input-init class="form-outline mb-4">
+                                                                    <input type="email" required id="form3Example3" class="form-control" />
+                                                                    <label class="form-label" for="form3Example3">Email address</label>
+                                                                </div>
+<!-- Pledge amount input -->
+                                                                <div class="form-group">
+                                                                    <label for="pledge-amount">Pledge Amount:</label>
+                                                                    <input type="number" min="1" max="100000" step="0.01" id="pledge-amount" name="pledge-amount" class="form-control" required>
+                                                                </div>
+<!-- Submit button -->
+                                                                <button data-mdb-ripple-init type="submit" class="btn btn-primary btn-block mb-4">Preview Pledge</button>
+<p id="confirmation" role="status" aria-live="polite"></p>
+</form>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="note note-warning mb-3">
+                                                    <strong>Event information:</strong>  We believe in nurturing the potential of our youth and shaping them into exemplary citizens of our community. 
+                                                    Our Little League organization isn't just about playing sports; it's about instilling essential life skills like leadership, courage, and teamwork in teenagers. 
+                                                    We provide a safe and interactive space where young individuals can learn and grow, both on and off the field.
+                                                    Every donation we receive goes directly towards supporting our mission. 
+                                                    From purchasing uniforms to arranging travel for tournaments, every aspect of our organization is geared toward the growth and development of our players. 
+                                                    Through mentorship, coaching, and structured activities, we empower our youth to become positive contributors to society.
+                                                    With your support, we can continue to make a difference in the lives of our young athletes. 
+                                                    Whether it's through donations, volunteering your time, or spreading the word about our organization, every contribution counts. Together, we can provide the resources and guidance necessary for our youth to thrive and become the leaders of tomorrow.
+                                                    Join us in our journey to shape the future generation and create a stronger, more vibrant community for us all.
+                                                </div>
+                                            </div>
+                                        </section>
+                                
+
+                                            <footer class="bg-dark text-white py-4">
+                                                <div class="container">
+                                                    <div class="row">
+                                                        <div class="col d-flex justify-content-center">
+                                                            <p class="mb-0">3422 Cullen Blvd, Houston, TX 77204</p>
+                                                        </div>
+                                                        <div class="col d-flex justify-content-center">
+                                                            <div class="social-icons">
+                                                                <!-- Facebook -->
+                                                                <a class="btn text-white" data-mdb-ripple-init style="background-color: #3b5998;" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" role="button"><i class="fab fa-facebook-f"></i></a>
+                                                                <!-- Instagram -->
+                                                                <a class="btn text-white" data-mdb-ripple-init style="background-color: #ac2bac;" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" role="button"><i class="fab fa-instagram"></i></a>
+                                                                <!-- Youtube -->
+                                                                <a class="btn text-white" data-mdb-ripple-init style="background-color: #ed302f;" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" role="button"><i class="fab fa-youtube"></i></a>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col d-flex justify-content-center">
+                                                            <p class="mb-0">&copy; 2024 Jarrell Warren. </p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </footer>
+<script src="js/app.js"></script>
+</body>
+</html>
